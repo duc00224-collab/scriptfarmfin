@@ -1,0 +1,37 @@
+_G.webhook="Enter"
+
+_G.melee=true
+_G.defense=false
+_G.sword=false
+_G.fruit=false
+
+_G.y=9
+
+_G.tool_level={
+       ["Combat"]=true,
+       ["Sword"]=false,
+       ["Fruit Power"]=false
+}
+_G.skill_level= {
+        ["Z"] = true,
+        ["X"] = true,
+        ["C"] = true,
+        ["V"] = true,
+        ["B"] = true,
+        ["E"] = true
+}
+
+_G.tool={
+       ["Combat"]=false,
+       ["Sword"]=true,
+       ["Fruit Power"]=true
+}
+
+_G.skill = {
+        ["Z"] = true,
+        ["X"] = true,
+        ["C"] = true,
+        ["V"] = true,
+        ["B"] = true,
+        ["E"] = true
+}
